@@ -7,6 +7,9 @@ set -e
 DIST_DIR="$(dirname "$0")/dist"
 DEPLOY_DIR="/opt/maw-dashboard"
 
+echo "🧪 Testing..."
+bun run test
+
 echo "🔨 Building..."
 bun run build
 
